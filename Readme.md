@@ -47,11 +47,11 @@ The objective is to identify sales trends, evaluate profit contributions, and un
 
 ### 1. Sales Performance Overview
 
-![Sales Performance Overview](images/Sales - Overview.png)
+![Sales Performance Overview](images/Sales-Overview.png)
 
 ### 2. Profitability Analysis
 
-![Profitability Analysis](images/Profitability - Analysis.png)
+![Profitability Analysis](images/Profitability-Analysis.png)
 
 ## Project Structure
 
