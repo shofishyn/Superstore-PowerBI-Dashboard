@@ -51,7 +51,7 @@ The objective is to identify sales trends, evaluate profit contributions, and un
 
 ### 2. Profitability Analysis
 
-![Profitability Analysis](images/Profitability-Analysis.png)
+![Profitability Analysis](images/Profitability-Analaysis.png)
 
 ## Project Structure
 
