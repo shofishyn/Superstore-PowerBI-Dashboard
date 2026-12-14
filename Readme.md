@@ -63,8 +63,10 @@ sales-performance-analysis/
 │   └── profitability-analysis.png
 │
 ├── README.md
+├── Superstore Retail Analytics.pbix
+│
 └── dataset/
-    └── Sample-Superstore.csv
+    └── Superstore.csv
 ```
 
 ## Conclusion
